@@ -1,0 +1,4 @@
+interface:
+  display_name: "Proactive Skill Capture"
+  short_description: "Turn repeatable workflows into skills"
+  default_prompt: "Use $proactive-skill-capture to decide whether this repeated workflow should be captured as a reusable Codex skill."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Local Health"
+  short_description: "Diagnose Codex path and sandbox issues"
+  default_prompt: "Use $codex-local-health to diagnose and repair my local Codex install, PATH, bubblewrap, and sandbox health."
